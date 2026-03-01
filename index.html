@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KN Snake Game</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <h1>KN Snake Game</h1>
+        <div class="status">
+          <span>Score: <strong id="score">0</strong></span>
+          <span id="state">Running</span>
+        </div>
+      </header>
+
+      <section
+        id="board"
+        class="board"
+        role="img"
+        aria-label="Snake game board"
+      ></section>
+
+      <section class="actions">
+        <button id="restartBtn" type="button">Restart</button>
+        <button id="pauseBtn" type="button">Pause</button>
+      </section>
+
+      <section class="controls" aria-label="On-screen controls">
+        <button data-dir="up" aria-label="Move up">↑</button>
+        <div class="middle-row">
+          <button data-dir="left" aria-label="Move left">←</button>
+          <button data-dir="down" aria-label="Move down">↓</button>
+          <button data-dir="right" aria-label="Move right">→</button>
+        </div>
+      </section>
+
+      <p class="help">Controls: Arrow keys or WASD. Press Space to pause/resume.</p>
+    </main>
+
+    <script type="module" src="./snake.js"></script>
+  </body>
+</html>

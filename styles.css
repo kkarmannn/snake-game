@@ -1,0 +1,99 @@
+:root {
+  --bg: #f5f5f5;
+  --panel: #ffffff;
+  --text: #111111;
+  --muted: #666666;
+  --grid: #dddddd;
+  --snake: #188038;
+  --food: #c5221f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.75rem;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.status {
+  display: flex;
+  gap: 1rem;
+  color: var(--muted);
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), 1fr);
+  width: min(92vw, 560px);
+  height: min(92vw, 560px);
+  background: var(--panel);
+  border: 1px solid #cccccc;
+}
+
+.cell {
+  border: 1px solid var(--grid);
+}
+
+.cell.snake {
+  background: var(--snake);
+}
+
+.cell.food {
+  background: var(--food);
+}
+
+.actions {
+  margin-top: 0.75rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+button {
+  font: inherit;
+  padding: 0.5rem 0.75rem;
+}
+
+.controls {
+  margin-top: 0.75rem;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.middle-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.help {
+  color: var(--muted);
+  margin-top: 0.75rem;
+}
+
+@media (min-width: 900px) {
+  .controls {
+    display: none;
+  }
+}
